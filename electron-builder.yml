@@ -1,0 +1,21 @@
+appId: com.ahmed.softwarehub
+productName: AS Programs
+copyright: Copyright © 2026 Ahmed
+directories: { output: release, buildResources: build }
+files: [ dist/**, dist-electron/**, build/icon.png, package.json ]
+asar: true
+asarUnpack: [ "**/node_modules/better-sqlite3/**" ]
+npmRebuild: true
+win:
+  target: [ { target: nsis, arch: [ x64 ] } ]
+  icon: build/icon.ico
+  artifactName: AhmedSoftwareHub-Setup-${version}.exe
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: always
+  createStartMenuShortcut: true
+  shortcutName: AS Programs
+  uninstallDisplayName: AS Programs
+  deleteAppDataOnUninstall: false
