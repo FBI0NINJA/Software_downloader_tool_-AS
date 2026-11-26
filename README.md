@@ -14,7 +14,7 @@ By default the app starts its **own local API + SQLite database** (in `%APPDATA%
 ## Install & run (development)
 ```
 npm install
-npm run dev:server        # API on http://127.0.0.1:4777  (terminal 1)
+npm run dev:server        # API on http://127.0.0.1:........  (terminal 1)
 npm run dev:web           # UI in a browser (terminal 2; downloads open the official link, no download manager)
 npm start                 # build + run the real Electron app
 ```
