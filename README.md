@@ -1,4 +1,4 @@
-# AHMED SOFTWARE HUB
+# AHMED SOFTWARE
 
 Windows desktop software marketplace: browse, download (with a real download manager), manage and update software from **official publisher sources**. Electron + React + TypeScript + Tailwind, Node/Express API, SQLite (optional PostgreSQL/Supabase analytics mirror).
 
